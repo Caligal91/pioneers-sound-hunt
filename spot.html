@@ -91,7 +91,7 @@ if(['s','a','t','p'].indexOf(k)<0) document.write('<script src="sounds/'+k+'.js?
     queue = names.slice();
     const next = () => {
       if (!queue.length) { if (done) done(); return; }
-      const a = new Audio('voice-au/' + queue.shift() + '.mp3?v=7');
+      const a = new Audio('voice-au/' + queue.shift() + '.mp3?v=8');
       current = a; a.onended = next;
       a.onerror = () => { queue = []; speak(fallback); if (done) setTimeout(done, 1500); };
       const p = a.play(); if (p && p.catch) p.catch(() => { queue = []; if (done) done(); });
